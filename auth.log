@@ -1,0 +1,8 @@
+Dec  7 10:01:22 server sshd[1201]: Failed password for root from 203.0.113.5 port 52144 ssh2
+Dec  7 10:01:25 server sshd[1203]: Failed password for root from 203.0.113.5 port 52150 ssh2
+Dec  7 10:01:29 server sshd[1205]: Failed password for admin from 203.0.113.5 port 52161 ssh2
+Dec  7 10:02:03 server sshd[1210]: Accepted password for alice from 198.51.100.20 port 40222 ssh2
+Dec  7 10:03:41 server sshd[1214]: Failed password for ubuntu from 192.0.2.77 port 33310 ssh2
+Dec  7 10:03:44 server sshd[1216]: Failed password for root from 203.0.113.5 port 52188 ssh2
+Dec  7 10:04:10 server sshd[1220]: Failed password for admin from 203.0.113.5 port 52199 ssh2
+Dec  7 10:05:02 server sshd[1225]: Accepted password for bob from 198.51.100.31 port 40590 ssh2
